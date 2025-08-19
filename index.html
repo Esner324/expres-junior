@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Expres Junior | Viajes Internacionales</title>
+  <meta name="description" content="Expres Junior: agencia de viajes internacionales. Encuentra destinos, paquetes y promociones. Reserva fácil y rápido." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" data-link>
+        <div class="logo">✈️</div>
+        <span>Expres Junior</span>
+      </a>
+      <nav class="menu">
+        <a href="#home" data-link class="active">Inicio</a>
+        <a href="#destinos" data-link>Destinos</a>
+        <a href="#paquetes" data-link>Paquetes</a>
+        <a href="#nosotros" data-link>Nosotros</a>
+        <a href="#contacto" data-link>Contacto</a>
+      </nav>
+      <div class="cta">
+        <button class="btn ghost" onclick="go('#ayuda')">Ayuda</button>
+        <button class="btn primary" onclick="go('#reservar')">Reservar</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- INICIO -->
+    <section id="home" class="page active">
+      <div class="hero">
+        <div class="hero-card">
+          <span class="badge">🌎 Viajes internacionales • Mejor precio garantizado</span>
+          <h1>Explora el mundo con <span style="color:var(--primary)">Expres Junior</span></h1>
+          <p>Vuela desde Perú a los destinos más soñados. Compara tarifas, arma tu paquete y vive experiencias inolvidables.</p>
+        </div>
+        <div class="hero-img">
+          <span class="ribbon">Ofertas especiales</span>
+          <img alt="Avión sobre paisaje" src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?q=80&w=1600&auto=format&fit=crop"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTINOS -->
+    <section id="destinos" class="page">
+      <h2>Destinos populares</h2>
+      <p>Encuentra tu próximo destino internacional favorito.</p>
+      <div class="grid">
+        <article class="card">
+          <img alt="Ecuador" src="https://images.unsplash.com/photo-1565120130285-97c6d8e2e1f1?q=80&w=1600&auto=format&fit=crop"/>
+          <div class="content"><h3>Ecuador</h3><p>Conoce la Mitad del Mundo y su cultura.</p><span class="chip">Sudamérica</span></div>
+        </article>
+        <article class="card">
+          <img alt="Nueva York" src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=1600&auto=format&fit=crop"/>
+          <div class="content"><h3>Nueva York</h3><p>La Gran Manzana, luces y Broadway.</p><span class="chip">EE. UU.</span></div>
+        </article>
+        <article class="card">
+          <img alt="Machu Picchu" src="https://images.unsplash.com/photo-1583355774989-906fbd874f11?q=80&w=1600&auto=format&fit=crop"/>
+          <div class="content"><h3>Machu Picchu</h3><p>Maravilla del mundo en el corazón de Perú.</p><span class="chip">Perú</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="page">
+      <h2>Sobre Expres Junior</h2>
+      <p>Somos una empresa de viajes internacionales con sede en <strong>Ica, Perú</strong>. Nos enfocamos en crear experiencias seguras, divertidas y con la mejor relación calidad-precio.</p>
+      <div class="grid">
+        <article class="card"><div class="content"><h3>Misión</h3><p>Acercar el mundo a nuestros viajeros con soluciones simples y precios transparentes.</p></div></article>
+        <article class="card"><div class="content"><h3>Visión</h3><p>Ser la agencia juvenil líder de Latinoamérica en viajes internacionales.</p></div></article>
+        <article class="card"><div class="content"><h3>Valores</h3><p>Confianza, honestidad, diversidad y pasión por viajar.</p></div></article>
+      </div>
+      <h3 style="margin-top:24px">Ubicación</h3>
+      <p>📍 Av. JJ Elias, Ica, Perú</p>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="page">
+      <h2>Contáctanos</h2>
+      <p>Escríbenos y armamos tu viaje soñado.</p>
+      <aside class="card"><div class="content"><h3>Información</h3><p>📍 Av. Principal 123, Ica, Perú<br/>☎️ +51 999 999 999<br/>✉️ hola@expresjunior.com</p><p>Horario: L-V 9:00–18:00</p></div></aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>
+        <h3>Expres Junior</h3>
+        <p>Agencia de viajes internacionales con base en Ica, Perú. Soñamos, planeamos y volamos contigo.</p>
+      </div>
+      <div>
+        <strong>Empresa</strong>
+        <a href="#nosotros" data-link>Quiénes somos</a>
+        <a href="#destinos" data-link>Destinos</a>
+        <a href="#contacto" data-link>Contacto</a>
+      </div>
+      <div>
+        <strong>Servicios</strong>
+        <a href="#paquetes" data-link>Paquetes</a>
+        <a href="#reservar" data-link>Reservas</a>
+      </div>
+      <div>
+        <strong>Legal</strong>
+        <a href="#ayuda" data-link>Privacidad</a>
+        <a href="#ayuda" data-link>Términos</a>
+      </div>
+    </div>
+    <div class="container" style="margin-top:18px; color:#64748b">© <span id="year"></span> Expres Junior. Todos los derechos reservados.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
